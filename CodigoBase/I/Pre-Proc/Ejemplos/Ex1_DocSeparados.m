@@ -1,0 +1,1 @@
+bow=preproc_bow('Predeterminadas','C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Experimentacion\2020\Corpora\2 Cartas a la Dirección 2 (full)','si')

@@ -1,0 +1,225 @@
+Creando modelo BOW
+
+
+Fecha_y_hora = 
+
+  <a href="matlab:helpPopup('datetime')" style="font-weight:bold">datetime</a>
+
+   29-Apr-2025 00:01:49
+
+Creando matriz TFIDF
+
+Matriz TFIDF creada con éxito
+
+Aplicando método Función de Codificación de Documento (FDC)
+
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('conv2')" style="font-weight:bold">conv2</a>
+Sparse matrices are not supported.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('conv', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\datafun\conv.m', 41)" style="font-weight:bold">conv</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\datafun\conv.m',41,0)">line 41</a>)
+    c = conv2(a(:),b(:),shape);
+        ^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wconv1', 'C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wconv1.m', 21)" style="font-weight:bold">wconv1</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wconv1.m',21,0)">line 21</a>)
+y = conv(x,f,shape);
+    ^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('dwt', 'C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\dwt.m', 121)" style="font-weight:bold">dwt</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\dwt.m',121,0)">line 121</a>)
+z = wconv1(y,Lo_D,'valid');
+    ^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wavedec', 'C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wavedec.m', 83)" style="font-weight:bold">wavedec</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wavedec.m',83,0)">line 83</a>)
+    [x,d] = dwt(x,Lo_D,Hi_D,'mode',mode); % decomposition
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wavelet_columnas', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m', 36)" style="font-weight:bold">wavelet_columnas</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m',36,0)">line 36</a>)
+        [C, L] = wavedec(A_ajustada(:, j), log2(nueva_m), wavelet);
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('FuncCodDoc', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m', 5)" style="font-weight:bold">FuncCodDoc</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m',5,0)">line 5</a>)
+    Mwav=wavelet_columnas(Msig,decomposition,wavelet);
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>FDC_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 566)" style="font-weight:bold">TextClustersMaker>FDC_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',566,0)">line 566</a>)
+[FDC,Msig,tcf]=FuncCodDoc(M, dec_level, wav_trans);
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''FDC_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('FDC_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\datafun\conv.m',41,0)
+prueba
+
+Mwav =
+
+    0.1280    0.0960    0.0480    0.4690    0.1120
+   -0.0640   -0.0960    0.0480    0.2770   -0.0160
+    0.0453         0    0.0679   -0.4596    0.0679
+
+
+Msig =
+
+    0.0640         0    0.0960    0.0480    0.0960
+         0         0         0    0.6980         0
+    0.0960    0.0960         0    0.0960    0.0640
+
+
+tcf =
+
+     2     3     1
+
+opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\datafun\conv.m',41,0)
+opentoline('C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wconv1.m',21,0)
+opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',566,0)
+Aplicando método Función de Codificación de Documento (FDC)
+
+
+ans =
+
+       11810         288
+
+{Unable to perform assignment because the indices on the left side are not compatible with the size of the right side.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wavelet_columnas', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m', 38)" style="font-weight:bold">wavelet_columnas</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m',38,0)">line 38</a>)
+        A_wavelet(:, j) = C;
+        ^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('FuncCodDoc', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m', 9)" style="font-weight:bold">FuncCodDoc</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m',9,0)">line 9</a>)
+    Mwav=wavelet_columnas(Msig,decomposition,wavelet);
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>FDC_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 566)" style="font-weight:bold">TextClustersMaker>FDC_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',566,0)">line 566</a>)
+[FDC,Msig,tcf]=FuncCodDoc(M, dec_level, wav_trans);
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''FDC_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('FDC_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+Aplicando método Función de Codificación de Documento (FDC)
+
+
+m =
+
+       11810
+
+
+n =
+
+   288
+
+
+sizeMsig =
+
+       11810         288
+
+{Unable to perform assignment because the indices on the left side are not compatible with the size of the right side.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wavelet_columnas', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m', 38)" style="font-weight:bold">wavelet_columnas</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m',38,0)">line 38</a>)
+        A_wavelet(:, j) = C;
+        ^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('FuncCodDoc', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m', 9)" style="font-weight:bold">FuncCodDoc</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m',9,0)">line 9</a>)
+    Mwav=wavelet_columnas(Msig,decomposition,wavelet);
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>FDC_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 566)" style="font-weight:bold">TextClustersMaker>FDC_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',566,0)">line 566</a>)
+[FDC,Msig,tcf]=FuncCodDoc(M, dec_level, wav_trans);
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''FDC_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('FDC_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m',9,0)
+Aplicando método Función de Codificación de Documento (FDC)
+
+{Unable to perform assignment because the indices on the left side are not compatible with the size of the right side.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wavelet_columnas', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m', 38)" style="font-weight:bold">wavelet_columnas</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m',38,0)">line 38</a>)
+        A_wavelet(:, j) = C;
+        ^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('FuncCodDoc', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m', 9)" style="font-weight:bold">FuncCodDoc</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m',9,0)">line 9</a>)
+    Mwav=wavelet_columnas(Msig,decomposition,wavelet);
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>FDC_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 566)" style="font-weight:bold">TextClustersMaker>FDC_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',566,0)">line 566</a>)
+[FDC,Msig,tcf]=FuncCodDoc(M, dec_level, wav_trans);
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''FDC_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('FDC_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m',38,0)
+Aplicando método Función de Codificación de Documento (FDC)
+
+
+sizeA_wavelet =
+
+       16384         288
+
+{Unable to perform assignment because the size of the left side is 16384-by-1 and the size of the right side is 16413-by-1.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wavelet_columnas', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m', 39)" style="font-weight:bold">wavelet_columnas</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m',39,0)">line 39</a>)
+        % Se reconstruye la señal usando los coeficientes DWT
+        ^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('FuncCodDoc', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m', 9)" style="font-weight:bold">FuncCodDoc</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m',9,0)">line 9</a>)
+    Mwav=wavelet_columnas(Msig,decomposition,wavelet);
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>FDC_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 566)" style="font-weight:bold">TextClustersMaker>FDC_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',566,0)">line 566</a>)
+[FDC,Msig,tcf]=FuncCodDoc(M, dec_level, wav_trans);
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''FDC_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('FDC_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+Aplicando método Función de Codificación de Documento (FDC)
+
+
+sizeA_wavelet =
+
+       16384         288
+
+
+sizeC =
+
+       16413           1
+
+{Unable to perform assignment because the indices on the left side are not compatible with the size of the right side.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wavelet_columnas', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m', 40)" style="font-weight:bold">wavelet_columnas</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m',40,0)">line 40</a>)
+        A_wavelet(:, j) = C;
+        ^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('FuncCodDoc', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m', 9)" style="font-weight:bold">FuncCodDoc</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m',9,0)">line 9</a>)
+    Mwav=wavelet_columnas(Msig,decomposition,wavelet);
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>FDC_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 566)" style="font-weight:bold">TextClustersMaker>FDC_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',566,0)">line 566</a>)
+[FDC,Msig,tcf]=FuncCodDoc(M, dec_level, wav_trans);
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''FDC_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('FDC_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+

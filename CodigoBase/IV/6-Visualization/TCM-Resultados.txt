@@ -1,0 +1,48 @@
+Obteniendo medidas de calidad del agrupamiento
+
+
+ans =
+
+         199       10268
+
+
+ans =
+
+   199     1
+
+
+--- Métricas internas del agrupamiento ---
+
+    <strong>Overall_Similarity</strong>    <strong>Silhouette_Index</strong>
+    <strong>__________________</strong>    <strong>________________</strong>
+
+          12.281                NaN       
+
+--- Métricas externas por clase ---
+
+        <strong>Clase</strong>         <strong>Precision (%)</strong>    <strong>Recall (%)</strong>
+    <strong>______________</strong>    <strong>_____________</strong>    <strong>__________</strong>
+
+    Alianzas                0              0     
+    Innovacion              0              0     
+    Macroeconomia           0              0     
+    Otra                    0              0     
+    Regulaciones            0              0     
+    Reputacion              0              0     
+    Sostenibilidad          0              0     
+
+
+--- Métricas externas globales ---
+
+Precisión promedio: 0.00%
+Recall promedio:    0.00%
+F1-score:           0.00%
+Pureza (Purity):    31.16%
+Entropía:           505.4595 bits
+[Warning: Se eliminaron 1 documentos con NaN.] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('comparar_clasificacion', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\IV\6-Visualization\comparar_clasificacion.m', 29)" style="font-weight:bold">comparar_clasificacion</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\IV\6-Visualization\comparar_clasificacion.m',29,0)">line 29</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>MedidasClasif_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 1334)" style="font-weight:bold">TextClustersMaker>MedidasClasif_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',1334,0)">line 1334</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''MedidasClasif_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('MedidasClasif_Callback',hObject,eventdata,guidata(hObject))</a>] 
+Ejecutando t-SNE...

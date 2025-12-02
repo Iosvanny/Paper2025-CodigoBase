@@ -1,0 +1,139 @@
+Realizando factorización NWMF de la matriz TFIDF
+
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('conv2')" style="font-weight:bold">conv2</a>
+Sparse matrices are not supported.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('dwt2', 'C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\dwt2.m', 108)" style="font-weight:bold">dwt2</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\dwt2.m',108,0)">line 108</a>)
+    z = conv2(y,Lo_D(:)','valid');
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wavedec2', 'C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wavedec2.m', 70)" style="font-weight:bold">wavedec2</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wavedec2.m',70,0)">line 70</a>)
+    [x,h,v,d] = dwt2(x,Lo_D,Hi_D); % decomposition
+                ^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('nwmf', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\3-NWMF\nwmf.m', 8)" style="font-weight:bold">nwmf</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\3-NWMF\nwmf.m',8,0)">line 8</a>)
+    [wavelet_coeffs, sizes] = wavedec2(V, 2, wavelet_type);
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>NWMF_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 750)" style="font-weight:bold">TextClustersMaker>NWMF_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',750,0)">line 750</a>)
+[W, H, wavelet_coeffs] = nwmf(M, r, wav, it);
+                         ^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''NWMF_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('NWMF_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+matlab.lang.internal.introspective.errorDocCallback('conv2')
+Realizando factorización NWMF de la matriz TFIDF
+
+Realizando factorización NWMF de la matriz TFIDF
+
+Factorización NWMF de la matriz TFIDF con éxito
+
+Realizando factorización NWMF de la matriz TFIDF
+
+Factorización NWMF de la matriz TFIDF con éxito
+
+Realizando factorización NWMF de la matriz TFIDF
+
+Factorización NWMF de la matriz TFIDF con éxito
+
+Realizando factorización NWMF de la matriz TFIDF
+
+Factorización NWMF de la matriz TFIDF con éxito
+
+Realizando factorización NWMF de la matriz TFIDF
+
+Factorización NWMF de la matriz TFIDF con éxito
+
+Realizando factorización NWMF de la matriz TFIDF
+
+Factorización NWMF de la matriz TFIDF con éxito
+
+Realizando factorización NWMF de la matriz TFIDF
+
+
+Wavelet =
+
+    'coif1'
+
+Factorización NWMF de la matriz TFIDF con éxito
+
+Realizando factorización NWMF de la matriz TFIDF
+
+
+Rango_Interno =
+
+     4
+
+
+Wavelet =
+
+    'coif1'
+
+
+Iteraciones =
+
+   500
+
+Factorización NWMF de la matriz TFIDF con éxito
+
+Realizando factorización NWMF de la matriz TFIDF
+
+
+Rango_Interno =
+
+     4
+
+
+Wavelet =
+
+    'coif3'
+
+
+Iteraciones =
+
+   500
+
+Factorización NWMF de la matriz TFIDF con éxito
+
+Realizando factorización NWMF de la matriz TFIDF
+
+
+Rango_Interno =
+
+     4
+
+
+Wavelet =
+
+    'coif3'
+
+
+Iteraciones =
+
+   400
+
+Factorización NWMF de la matriz TFIDF con éxito
+
+Realizando factorización NWMF de la matriz TFIDF
+
+
+Rango_Interno =
+
+     3
+
+
+Wavelet =
+
+    'coif3'
+
+
+Iteraciones =
+
+   400
+
+Factorización NWMF de la matriz TFIDF con éxito
+

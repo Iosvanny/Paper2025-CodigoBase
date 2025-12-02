@@ -1,0 +1,628 @@
+
+Fecha_y_hora = 
+
+  <a href="matlab:helpPopup('datetime')" style="font-weight:bold">datetime</a>
+
+   21-Apr-2025 23:21:10
+
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('fileDatastore', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\io\datastore\file\fileDatastore.m', 227)" style="font-weight:bold">fileDatastore</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\io\datastore\file\fileDatastore.m',227,0)">line 227</a>)
+Cannot find files or folders matching: 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Experimentacion\2020\Corpora\1'.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>Crear_BOW_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 110)" style="font-weight:bold">TextClustersMaker>Crear_BOW_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',110,0)">line 110</a>)
+fds=fileDatastore(direccion,'ReadFcn',readFcn);
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''Crear_BOW_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('Crear_BOW_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+
+Fecha_y_hora = 
+
+  <a href="matlab:helpPopup('datetime')" style="font-weight:bold">datetime</a>
+
+   21-Apr-2025 23:21:56
+
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('tfidf')" style="font-weight:bold">tfidf</a>
+The value of 'IDFWeight' is invalid. Expected input to match one of these values:
+
+'unary', 'normal', 'smooth', 'max', 'probabilistic', 'textrank', 'classic-bm25'
+
+The input did not match any of the valid values.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('bagOfWords/tfidf', 'C:\Program Files\MATLAB\R2024b\toolbox\textanalytics\textanalytics\@bagOfWords\bagOfWords.m', 387)" style="font-weight:bold">bagOfWords/tfidf</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\textanalytics\textanalytics\@bagOfWords\bagOfWords.m',387,0)">line 387</a>)
+            parse(ip,bag,varargin{:});
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>Crear_M_TFIDF_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 177)" style="font-weight:bold">TextClustersMaker>Crear_M_TFIDF_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',177,0)">line 177</a>)
+N=tfidf(bag,'TFWeight',tf,'IDFWeight',idf);
+  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''Crear_M_TFIDF_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('Crear_M_TFIDF_Callback',hObject,eventdata,guidata(hObject))</a>
+
+Caused by:
+    Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('validatestring>checkString', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\lang\validatestring.m', 37)" style="font-weight:bold">validatestring>checkString</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\lang\validatestring.m',37,0)">line 37</a>)
+    Expected input to be one of these types:
+
+    char, string
+
+    Instead its type was double.
+} 
+Error while evaluating UIControl Callback.
+
+
+M =
+
+  479×6 <a href="matlab:helpPopup sparse" style="font-weight:bold">sparse</a> <a href="matlab:helpPopup('double')" style="font-weight:bold">double</a> matrix (520 nonzeros)
+
+   (1,1)       1.0986
+   (2,1)       1.0986
+   (3,1)       1.7918
+   (4,1)       1.7918
+   (5,1)       1.7918
+   (6,1)       1.7918
+   (7,1)       1.7918
+   (8,1)       1.7918
+   (9,1)       1.7918
+  (10,1)       1.7918
+  (11,1)       1.0986
+  (12,1)       1.7918
+  (13,1)       0.6931
+  (14,1)       1.7918
+  (15,1)       1.0986
+  (16,1)       1.7918
+  (17,1)       1.7918
+  (18,1)       1.7918
+  (19,1)       1.7918
+  (20,1)       1.7918
+  (21,1)       1.7918
+  (22,1)       1.7918
+  (23,1)       1.7918
+  (24,1)       1.7918
+  (25,1)       1.0986
+  (26,1)       1.7918
+  (27,1)       1.7918
+  (28,1)       1.7918
+  (29,1)       1.7918
+  (30,1)       1.7918
+  (31,1)       1.7918
+  (32,1)       1.7918
+  (33,1)       1.7918
+  (34,1)       1.7918
+  (35,1)       1.7918
+  (36,1)       1.7918
+  (37,1)       1.7918
+  (38,1)       1.7918
+  (39,1)       1.7918
+  (40,1)       1.7918
+  (41,1)       1.7918
+  (42,1)       1.7918
+  (43,1)       1.7918
+  (44,1)       1.7918
+  (45,1)       1.7918
+  (46,1)       1.0986
+  (47,1)       0.6931
+  (48,1)       1.7918
+  (49,1)       1.7918
+  (50,1)       1.0986
+  (51,1)       1.7918
+  (52,1)       1.7918
+  (53,1)       1.7918
+  (54,1)       1.7918
+  (55,1)       1.7918
+  (56,1)       1.7918
+   (1,2)       1.0986
+   (2,2)       1.0986
+  (57,2)       1.7918
+  (58,2)       1.0986
+  (59,2)       1.7918
+  (60,2)       1.7918
+  (61,2)       1.7918
+  (62,2)       1.7918
+  (63,2)       1.7918
+  (64,2)       1.7918
+  (65,2)       1.7918
+  (66,2)       1.7918
+  (67,2)       1.7918
+  (68,2)       1.7918
+  (69,2)       1.7918
+  (70,2)       1.7918
+  (71,2)       1.7918
+  (72,2)       1.7918
+  (73,2)       1.7918
+  (74,2)       1.7918
+  (75,2)       1.7918
+  (76,2)       1.7918
+  (77,2)       1.7918
+  (78,2)       1.7918
+  (79,2)       1.7918
+  (80,2)       0.6931
+  (81,2)       1.7918
+  (82,2)       1.7918
+  (83,2)       1.7918
+  (84,2)       1.7918
+  (85,2)       1.7918
+  (86,2)       1.7918
+  (87,2)       1.7918
+  (88,2)       1.7918
+  (89,2)       1.7918
+  (90,2)       1.7918
+  (91,2)       1.7918
+  (92,2)       1.7918
+  (93,2)       1.7918
+  (94,2)       1.7918
+  (95,2)       1.7918
+  (96,2)       1.7918
+  (97,2)       1.7918
+  (98,2)       1.7918
+  (99,2)       1.7918
+ (100,2)       1.7918
+ (101,2)       1.7918
+ (102,2)       1.7918
+ (103,2)       1.7918
+ (104,2)       1.7918
+ (105,2)       1.7918
+ (106,2)       1.7918
+ (107,2)       1.7918
+ (108,2)       1.7918
+ (109,2)       1.7918
+ (110,2)       1.7918
+ (111,2)       1.7918
+ (112,2)       1.7918
+ (113,2)       1.7918
+ (114,2)       1.7918
+ (115,2)       1.7918
+ (116,2)       1.7918
+ (117,2)       1.7918
+ (118,2)       1.7918
+ (119,2)       1.7918
+ (120,2)       1.7918
+ (121,2)       1.7918
+ (122,2)       1.7918
+ (123,2)       1.7918
+ (124,2)       1.7918
+ (125,2)       1.7918
+ (126,2)       1.7918
+ (127,2)       1.7918
+ (128,2)       1.0986
+ (129,2)       1.7918
+ (130,2)       1.7918
+ (131,2)       1.7918
+ (132,2)       1.7918
+ (133,2)       1.7918
+ (134,2)       1.7918
+ (135,2)       1.7918
+ (136,2)       1.7918
+ (137,2)       1.7918
+ (138,2)       1.7918
+ (139,2)       1.7918
+ (140,2)       1.7918
+ (141,2)       1.0986
+ (142,2)       1.7918
+ (143,2)       1.7918
+ (144,2)       1.7918
+ (145,2)       1.7918
+ (146,2)       1.7918
+ (147,2)       1.7918
+ (148,2)       1.7918
+ (149,2)       1.7918
+ (150,2)       1.7918
+ (151,2)       1.7918
+ (152,2)       1.7918
+ (153,2)       1.7918
+ (154,2)       1.7918
+ (155,2)       1.7918
+ (156,2)       1.7918
+ (157,2)       1.7918
+ (158,2)       1.7918
+ (159,2)       1.7918
+ (160,2)       1.7918
+ (161,2)       1.7918
+ (162,2)       1.7918
+ (163,2)       1.7918
+ (164,2)       1.7918
+ (165,2)       1.7918
+ (166,2)       1.7918
+ (167,2)       1.7918
+ (168,2)       1.7918
+ (169,2)       1.7918
+ (170,2)       1.7918
+  (46,3)       1.0986
+  (47,3)       0.6931
+ (171,3)       1.0986
+ (172,3)       1.7918
+ (173,3)       1.7918
+ (174,3)       1.7918
+ (175,3)       1.7918
+ (176,3)       1.7918
+ (177,3)       1.7918
+ (178,3)       1.0986
+ (179,3)       1.7918
+ (180,3)       1.7918
+ (181,3)       1.0986
+ (182,3)       1.0986
+ (183,3)       1.7918
+ (184,3)       1.0986
+ (185,3)       1.0986
+ (186,3)       1.0986
+ (187,3)       1.7918
+ (188,3)       1.0986
+ (189,3)       1.7918
+ (190,3)       1.7918
+ (191,3)       1.0986
+ (192,3)       1.7918
+ (193,3)       1.7918
+ (194,3)       1.7918
+ (195,3)       1.7918
+ (196,3)       1.7918
+ (197,3)       1.0986
+ (198,3)       1.7918
+ (199,3)       1.7918
+ (200,3)       1.7918
+ (201,3)       1.7918
+ (202,3)       1.7918
+ (203,3)       1.7918
+ (204,3)       1.7918
+ (205,3)       1.7918
+ (206,3)       1.7918
+ (207,3)       1.7918
+ (208,3)       1.7918
+ (209,3)       1.7918
+ (210,3)       1.7918
+ (211,3)       1.7918
+ (212,3)       1.7918
+ (213,3)       1.7918
+ (214,3)       1.7918
+ (215,3)       1.7918
+ (216,3)       1.7918
+ (217,3)       1.7918
+ (218,3)       1.7918
+ (219,3)       1.7918
+ (220,3)       1.7918
+ (221,3)       1.0986
+ (222,3)       1.7918
+ (223,3)       1.7918
+ (224,3)       1.7918
+ (225,3)       1.0986
+ (226,3)       1.7918
+ (227,3)       1.7918
+ (228,3)       1.7918
+ (229,3)       1.7918
+ (230,3)       1.7918
+ (231,3)       1.7918
+ (232,3)       1.7918
+ (233,3)       1.7918
+ (234,3)       1.7918
+ (235,3)       1.7918
+ (236,3)       1.7918
+ (237,3)       1.7918
+ (238,3)       1.7918
+ (239,3)       1.7918
+ (240,3)       1.7918
+ (241,3)       1.7918
+ (242,3)       1.7918
+ (243,3)       1.7918
+ (244,3)       1.7918
+ (245,3)       1.0986
+ (246,3)       1.7918
+ (247,3)       1.7918
+ (248,3)       1.7918
+ (249,3)       1.7918
+ (250,3)       1.7918
+ (251,3)       1.7918
+ (252,3)       1.7918
+ (253,3)       1.7918
+ (254,3)       1.7918
+ (255,3)       1.7918
+ (256,3)       1.7918
+ (257,3)       1.7918
+ (258,3)       1.7918
+ (259,3)       1.7918
+ (260,3)       1.7918
+ (261,3)       1.7918
+ (262,3)       1.7918
+ (263,3)       1.7918
+ (264,3)       1.7918
+ (265,3)       1.7918
+ (266,3)       1.7918
+ (267,3)       1.7918
+ (268,3)       1.7918
+ (269,3)       1.7918
+ (270,3)       1.7918
+  (11,4)       1.0986
+  (13,4)       0.6931
+  (50,4)       1.0986
+ (141,4)       1.0986
+ (171,4)       1.0986
+ (178,4)       1.0986
+ (181,4)       1.0986
+ (182,4)       1.0986
+ (184,4)       1.0986
+ (185,4)       1.0986
+ (186,4)       1.0986
+ (188,4)       1.0986
+ (191,4)       1.0986
+ (197,4)       1.0986
+ (221,4)       1.0986
+ (225,4)       1.0986
+ (271,4)       1.7918
+ (272,4)       1.7918
+ (273,4)       1.7918
+ (274,4)       1.7918
+ (275,4)       1.7918
+ (276,4)       1.7918
+ (277,4)       1.7918
+ (278,4)       1.7918
+ (279,4)       1.7918
+ (280,4)       1.7918
+ (281,4)       1.7918
+ (282,4)       1.7918
+ (283,4)       1.7918
+ (284,4)       1.7918
+ (285,4)       1.7918
+ (286,4)       1.7918
+ (287,4)       1.7918
+ (288,4)       1.7918
+ (289,4)       1.7918
+ (290,4)       1.7918
+ (291,4)       1.7918
+ (292,4)       1.7918
+ (293,4)       1.7918
+ (294,4)       1.7918
+ (295,4)       1.7918
+ (296,4)       1.7918
+ (297,4)       1.7918
+ (298,4)       1.7918
+ (299,4)       1.7918
+ (300,4)       1.7918
+ (301,4)       1.7918
+ (302,4)       1.7918
+ (303,4)       1.7918
+ (304,4)       1.7918
+ (305,4)       1.7918
+ (306,4)       1.0986
+ (307,4)       1.7918
+ (308,4)       1.7918
+ (309,4)       1.7918
+ (310,4)       1.7918
+ (311,4)       1.7918
+ (312,4)       1.7918
+ (313,4)       1.7918
+ (314,4)       1.7918
+ (315,4)       1.7918
+ (316,4)       1.7918
+ (317,4)       1.7918
+ (318,4)       1.7918
+ (319,4)       1.7918
+ (320,4)       1.0986
+ (321,4)       1.7918
+ (322,4)       1.0986
+ (323,4)       1.7918
+ (324,4)       1.7918
+ (325,4)       1.7918
+ (326,4)       1.0986
+ (327,4)       1.7918
+ (328,4)       1.7918
+ (329,4)       1.7918
+ (330,4)       1.7918
+ (331,4)       1.7918
+ (332,4)       1.7918
+ (333,4)       1.7918
+ (334,4)       1.7918
+ (335,4)       1.7918
+ (336,4)       1.7918
+  (47,5)       0.6931
+  (58,5)       1.0986
+  (80,5)       0.6931
+ (245,5)       1.0986
+ (337,5)       1.0986
+ (338,5)       1.0986
+ (339,5)       1.0986
+ (340,5)       1.7918
+ (341,5)       1.7918
+ (342,5)       1.7918
+ (343,5)       1.7918
+ (344,5)       1.0986
+ (345,5)       1.7918
+ (346,5)       1.7918
+ (347,5)       1.7918
+ (348,5)       1.7918
+ (349,5)       1.7918
+ (350,5)       1.7918
+ (351,5)       1.7918
+ (352,5)       1.0986
+ (353,5)       1.7918
+ (354,5)       1.7918
+ (355,5)       1.7918
+ (356,5)       1.7918
+ (357,5)       1.7918
+ (358,5)       1.7918
+ (359,5)       1.7918
+ (360,5)       1.7918
+ (361,5)       1.7918
+ (362,5)       1.7918
+ (363,5)       1.7918
+ (364,5)       1.7918
+ (365,5)       1.7918
+ (366,5)       1.7918
+ (367,5)       1.7918
+ (368,5)       1.7918
+ (369,5)       1.7918
+ (370,5)       1.0986
+ (371,5)       1.0986
+ (372,5)       1.7918
+ (373,5)       1.7918
+ (374,5)       1.7918
+ (375,5)       1.7918
+ (376,5)       1.7918
+ (377,5)       1.7918
+ (378,5)       1.7918
+ (379,5)       1.7918
+ (380,5)       1.7918
+ (381,5)       1.7918
+ (382,5)       1.0986
+ (383,5)       1.7918
+ (384,5)       1.7918
+ (385,5)       1.7918
+ (386,5)       1.7918
+ (387,5)       1.7918
+ (388,5)       1.7918
+ (389,5)       1.7918
+ (390,5)       1.7918
+ (391,5)       1.7918
+ (392,5)       1.7918
+ (393,5)       1.7918
+ (394,5)       1.7918
+ (395,5)       1.7918
+ (396,5)       1.7918
+ (397,5)       1.7918
+ (398,5)       1.7918
+ (399,5)       1.7918
+ (400,5)       1.7918
+ (401,5)       1.7918
+ (402,5)       1.7918
+ (403,5)       1.7918
+ (404,5)       1.7918
+ (405,5)       1.7918
+ (406,5)       1.7918
+ (407,5)       1.7918
+ (408,5)       1.7918
+ (409,5)       1.7918
+  (13,6)       0.6931
+  (15,6)       1.0986
+  (25,6)       1.0986
+  (80,6)       0.6931
+ (128,6)       1.0986
+ (306,6)       1.0986
+ (320,6)       1.0986
+ (322,6)       1.0986
+ (326,6)       1.0986
+ (337,6)       1.0986
+ (338,6)       1.0986
+ (339,6)       1.0986
+ (344,6)       1.0986
+ (352,6)       1.0986
+ (370,6)       1.0986
+ (371,6)       1.0986
+ (382,6)       1.0986
+ (410,6)       1.7918
+ (411,6)       1.7918
+ (412,6)       1.7918
+ (413,6)       1.7918
+ (414,6)       1.7918
+ (415,6)       1.7918
+ (416,6)       1.7918
+ (417,6)       1.7918
+ (418,6)       1.7918
+ (419,6)       1.7918
+ (420,6)       1.7918
+ (421,6)       1.7918
+ (422,6)       1.7918
+ (423,6)       1.7918
+ (424,6)       1.7918
+ (425,6)       1.7918
+ (426,6)       1.7918
+ (427,6)       1.7918
+ (428,6)       1.7918
+ (429,6)       1.7918
+ (430,6)       1.7918
+ (431,6)       1.7918
+ (432,6)       1.7918
+ (433,6)       1.7918
+ (434,6)       1.7918
+ (435,6)       1.7918
+ (436,6)       1.7918
+ (437,6)       1.7918
+ (438,6)       1.7918
+ (439,6)       1.7918
+ (440,6)       1.7918
+ (441,6)       1.7918
+ (442,6)       1.7918
+ (443,6)       1.7918
+ (444,6)       1.7918
+ (445,6)       1.7918
+ (446,6)       1.7918
+ (447,6)       1.7918
+ (448,6)       1.7918
+ (449,6)       1.7918
+ (450,6)       1.7918
+ (451,6)       1.7918
+ (452,6)       1.7918
+ (453,6)       1.7918
+ (454,6)       1.7918
+ (455,6)       1.7918
+ (456,6)       1.7918
+ (457,6)       1.7918
+ (458,6)       1.7918
+ (459,6)       1.7918
+ (460,6)       1.7918
+ (461,6)       1.7918
+ (462,6)       1.7918
+ (463,6)       1.7918
+ (464,6)       1.7918
+ (465,6)       1.7918
+ (466,6)       1.7918
+ (467,6)       1.7918
+ (468,6)       1.7918
+ (469,6)       1.7918
+ (470,6)       1.7918
+ (471,6)       1.7918
+ (472,6)       1.7918
+ (473,6)       1.7918
+ (474,6)       1.7918
+ (475,6)       1.7918
+ (476,6)       1.7918
+ (477,6)       1.7918
+ (478,6)       1.7918
+ (479,6)       1.7918
+
+{eval_nmf is not found in the current folder or on the MATLAB path, but exists in:
+    C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II
+
+<a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('cd ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II''')">Change the MATLAB current folder</a> or <a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('addpath ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II''')">add its folder to the MATLAB path</a>.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>Factorizar_NMF_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 385)" style="font-weight:bold">TextClustersMaker>Factorizar_NMF_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',385,0)">line 385</a>)
+[W,H,res,t,it]=eval_nmf(M, r, metodonmf, it, T);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''Factorizar_NMF_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('Factorizar_NMF_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+internal.matlab.desktop.commandwindow.executeCommandForUser('addpath ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II''')
+addpath 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II'
+{fact_nmf is not found in the current folder or on the MATLAB path, but exists in:
+    C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)
+
+<a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('cd ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)''')">Change the MATLAB current folder</a> or <a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('addpath ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)''')">add its folder to the MATLAB path</a>.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('eval_nmf', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\eval_nmf.m', 8)" style="font-weight:bold">eval_nmf</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\eval_nmf.m',8,0)">line 8</a>)
+   [W,H,res,t,it]=fact_nmf(M,r,"NNDSVD",'ActualizaciónMultiplicativaNMF(LEE)',it);
+   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>Factorizar_NMF_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 385)" style="font-weight:bold">TextClustersMaker>Factorizar_NMF_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',385,0)">line 385</a>)
+[W,H,res,t,it]=eval_nmf(M, r, metodonmf, it, T);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''Factorizar_NMF_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('Factorizar_NMF_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+

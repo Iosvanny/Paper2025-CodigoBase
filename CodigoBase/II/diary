@@ -1,0 +1,162 @@
+{fact_nmf is not found in the current folder or on the MATLAB path, but exists in:
+    C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)
+
+<a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('cd ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)''')">Change the MATLAB current folder</a> or <a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('addpath ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)''')">add its folder to the MATLAB path</a>.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('eval_nmf', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\eval_nmf.m', 8)" style="font-weight:bold">eval_nmf</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\eval_nmf.m',8,0)">line 8</a>)
+   [W,H,res,t,it]=fact_nmf(M,r,"NNDSVD",'ActualizaciónMultiplicativaNMF(LEE)',it);
+   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>Factorizar_NMF_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 385)" style="font-weight:bold">TextClustersMaker>Factorizar_NMF_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',385,0)">line 385</a>)
+[W,H,res,t,it]=eval_nmf(M, r, metodonmf, it, T);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''Factorizar_NMF_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('Factorizar_NMF_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+{fact_nmf is not found in the current folder or on the MATLAB path, but exists in:
+    C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)
+
+<a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('cd ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)''')">Change the MATLAB current folder</a> or <a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('addpath ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)''')">add its folder to the MATLAB path</a>.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('eval_nmf', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\eval_nmf.m', 8)" style="font-weight:bold">eval_nmf</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\eval_nmf.m',8,0)">line 8</a>)
+   [W,H,res,t,it]=fact_nmf(M,r,"NNDSVD",'ActualizaciónMultiplicativaNMF(LEE)',it);
+   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>Factorizar_NMF_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 400)" style="font-weight:bold">TextClustersMaker>Factorizar_NMF_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',400,0)">line 400</a>)
+[W,H,res,t,it]=eval_nmf(M, r, metodonmf, it, T);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''Factorizar_NMF_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('Factorizar_NMF_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+
+Fecha_y_hora = 
+
+  <a href="matlab:helpPopup('datetime')" style="font-weight:bold">datetime</a>
+
+   25-Apr-2025 00:39:19
+
+{CNMF is not found in the current folder or on the MATLAB path, but exists in:
+    C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\2-NMF_New
+
+<a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('cd ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\2-NMF_New''')">Change the MATLAB current folder</a> or <a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('addpath ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\2-NMF_New''')">add its folder to the MATLAB path</a>.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('eval_nmf', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\eval_nmf.m', 12)" style="font-weight:bold">eval_nmf</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\eval_nmf.m',12,0)">line 12</a>)
+    [W, H, res] = CNMF(M, r, T, it);
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>Factorizar_NMF_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 400)" style="font-weight:bold">TextClustersMaker>Factorizar_NMF_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',400,0)">line 400</a>)
+[W,H,res,t,it]=eval_nmf(M, r, metodonmf, it, T);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''Factorizar_NMF_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('Factorizar_NMF_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+
+metodoTNMF =
+
+    'Ortogonal'
+
+Realizando factorización TNMF de la matriz TFIDF
+Fecha_y_hora = 
+
+  <a href="matlab:helpPopup('datetime')" style="font-weight:bold">datetime</a>
+
+   25-Apr-2025 01:22:58
+
+
+Rango_Interno =
+
+  <a href="matlab:helpPopup('int64')" style="font-weight:bold">int64</a>
+
+   50
+
+
+Norma_residuo =
+
+  765.3807
+
+
+Tiempo_de_ejecucion =
+
+   64.6365
+
+
+Iteraciones =
+
+  <a href="matlab:helpPopup('int64')" style="font-weight:bold">int64</a>
+
+   50
+
+
+metodoNMF =
+
+    'Clásica'
+
+Realizando factorización NMF de la matriz TFIDF
+
+{fact_nmf is not found in the current folder or on the MATLAB path, but exists in:
+    C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)
+
+<a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('cd ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)''')">Change the MATLAB current folder</a> or <a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('addpath ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)''')">add its folder to the MATLAB path</a>.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('eval_nmf', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\eval_nmf.m', 8)" style="font-weight:bold">eval_nmf</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\eval_nmf.m',8,0)">line 8</a>)
+   [W,H,res,t,it]=fact_nmf(M,r,"NNDSVD",'ActualizaciónMultiplicativaNMF(LEE)',it);
+   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>Factorizar_NMF_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 409)" style="font-weight:bold">TextClustersMaker>Factorizar_NMF_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',409,0)">line 409</a>)
+[W,H,res,t,it]=eval_nmf(M, r, metodoNMF, it, T);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''Factorizar_NMF_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('Factorizar_NMF_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+
+metodoNMF =
+
+    'Clásica'
+
+Realizando factorización NMF de la matriz TFIDF
+
+{fact_nmf is not found in the current folder or on the MATLAB path, but exists in:
+    C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)
+
+<a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('cd ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)''')">Change the MATLAB current folder</a> or <a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('addpath ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\1-NMF (hecho en pregrado)''')">add its folder to the MATLAB path</a>.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('eval_nmf', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\eval_nmf.m', 8)" style="font-weight:bold">eval_nmf</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\eval_nmf.m',8,0)">line 8</a>)
+   [W,H,res,t,it]=fact_nmf(M,r,"NNDSVD",'ActualizaciónMultiplicativaNMF(LEE)',it);
+   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>Factorizar_NMF_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 409)" style="font-weight:bold">TextClustersMaker>Factorizar_NMF_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',409,0)">line 409</a>)
+[W,H,res,t,it]=eval_nmf(M, r, metodoNMF, it, T);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''Factorizar_NMF_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('Factorizar_NMF_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+

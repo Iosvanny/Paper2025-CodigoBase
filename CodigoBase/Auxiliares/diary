@@ -1,0 +1,624 @@
+
+Fecha_y_hora = 
+
+  <a href="matlab:helpPopup('datetime')" style="font-weight:bold">datetime</a>
+
+   19-Apr-2025 01:28:05
+
+
+M =
+
+  479×6 <a href="matlab:helpPopup sparse" style="font-weight:bold">sparse</a> <a href="matlab:helpPopup('double')" style="font-weight:bold">double</a> matrix (520 nonzeros)
+
+   (1,1)       0.6931
+   (2,1)       0.6931
+   (3,1)       1.3863
+   (4,1)       0.6931
+   (5,1)       0.6931
+   (6,1)       0.6931
+   (7,1)       0.6931
+   (8,1)       0.6931
+   (9,1)       0.6931
+  (10,1)       0.6931
+  (11,1)       0.6931
+  (12,1)       1.3863
+  (13,1)       0.6931
+  (14,1)       0.6931
+  (15,1)       0.6931
+  (16,1)       0.6931
+  (17,1)       0.6931
+  (18,1)       0.6931
+  (19,1)       0.6931
+  (20,1)       0.6931
+  (21,1)       0.6931
+  (22,1)       1.3863
+  (23,1)       1.3863
+  (24,1)       0.6931
+  (25,1)       0.6931
+  (26,1)       0.6931
+  (27,1)       0.6931
+  (28,1)       0.6931
+  (29,1)       0.6931
+  (30,1)       0.6931
+  (31,1)       0.6931
+  (32,1)       0.6931
+  (33,1)       0.6931
+  (34,1)       0.6931
+  (35,1)       0.6931
+  (36,1)       0.6931
+  (37,1)       0.6931
+  (38,1)       0.6931
+  (39,1)       0.6931
+  (40,1)       0.6931
+  (41,1)       0.6931
+  (42,1)       0.6931
+  (43,1)       0.6931
+  (44,1)       0.6931
+  (45,1)       1.3863
+  (46,1)       0.6931
+  (47,1)       0.6931
+  (48,1)       0.6931
+  (49,1)       0.6931
+  (50,1)       0.6931
+  (51,1)       0.6931
+  (52,1)       0.6931
+  (53,1)       0.6931
+  (54,1)       0.6931
+  (55,1)       0.6931
+  (56,1)       0.6931
+   (1,2)       2.0794
+   (2,2)       2.0794
+  (57,2)       0.6931
+  (58,2)       1.3863
+  (59,2)       0.6931
+  (60,2)       0.6931
+  (61,2)       0.6931
+  (62,2)       0.6931
+  (63,2)       1.3863
+  (64,2)       0.6931
+  (65,2)       4.1589
+  (66,2)       0.6931
+  (67,2)       0.6931
+  (68,2)       0.6931
+  (69,2)       2.7726
+  (70,2)       2.7726
+  (71,2)       1.3863
+  (72,2)       0.6931
+  (73,2)       0.6931
+  (74,2)       0.6931
+  (75,2)       0.6931
+  (76,2)       2.7726
+  (77,2)       0.6931
+  (78,2)       0.6931
+  (79,2)       0.6931
+  (80,2)       2.0794
+  (81,2)       0.6931
+  (82,2)       0.6931
+  (83,2)       1.3863
+  (84,2)       0.6931
+  (85,2)       0.6931
+  (86,2)       0.6931
+  (87,2)       0.6931
+  (88,2)       0.6931
+  (89,2)       0.6931
+  (90,2)       0.6931
+  (91,2)       0.6931
+  (92,2)       0.6931
+  (93,2)       0.6931
+  (94,2)       0.6931
+  (95,2)       0.6931
+  (96,2)       0.6931
+  (97,2)       0.6931
+  (98,2)       0.6931
+  (99,2)       0.6931
+ (100,2)       0.6931
+ (101,2)       0.6931
+ (102,2)       0.6931
+ (103,2)       1.3863
+ (104,2)       0.6931
+ (105,2)       0.6931
+ (106,2)       2.0794
+ (107,2)       0.6931
+ (108,2)       0.6931
+ (109,2)       0.6931
+ (110,2)       0.6931
+ (111,2)       0.6931
+ (112,2)       0.6931
+ (113,2)       0.6931
+ (114,2)       0.6931
+ (115,2)       0.6931
+ (116,2)       0.6931
+ (117,2)       0.6931
+ (118,2)       0.6931
+ (119,2)       0.6931
+ (120,2)       0.6931
+ (121,2)       0.6931
+ (122,2)       0.6931
+ (123,2)       0.6931
+ (124,2)       0.6931
+ (125,2)       0.6931
+ (126,2)       1.3863
+ (127,2)       0.6931
+ (128,2)       0.6931
+ (129,2)       0.6931
+ (130,2)       0.6931
+ (131,2)       0.6931
+ (132,2)       0.6931
+ (133,2)       0.6931
+ (134,2)       0.6931
+ (135,2)       0.6931
+ (136,2)       0.6931
+ (137,2)       0.6931
+ (138,2)       0.6931
+ (139,2)       0.6931
+ (140,2)       0.6931
+ (141,2)       1.3863
+ (142,2)       0.6931
+ (143,2)       0.6931
+ (144,2)       0.6931
+ (145,2)       0.6931
+ (146,2)       0.6931
+ (147,2)       0.6931
+ (148,2)       0.6931
+ (149,2)       0.6931
+ (150,2)       0.6931
+ (151,2)       0.6931
+ (152,2)       0.6931
+ (153,2)       0.6931
+ (154,2)       0.6931
+ (155,2)       0.6931
+ (156,2)       0.6931
+ (157,2)       0.6931
+ (158,2)       0.6931
+ (159,2)       0.6931
+ (160,2)       0.6931
+ (161,2)       0.6931
+ (162,2)       0.6931
+ (163,2)       0.6931
+ (164,2)       0.6931
+ (165,2)       0.6931
+ (166,2)       0.6931
+ (167,2)       0.6931
+ (168,2)       0.6931
+ (169,2)       0.6931
+ (170,2)       0.6931
+  (46,3)       0.6931
+  (47,3)       0.6931
+ (171,3)       2.0794
+ (172,3)       0.6931
+ (173,3)       0.6931
+ (174,3)       0.6931
+ (175,3)       1.3863
+ (176,3)       0.6931
+ (177,3)       0.6931
+ (178,3)       0.6931
+ (179,3)       2.0794
+ (180,3)       1.3863
+ (181,3)       1.3863
+ (182,3)       1.3863
+ (183,3)       0.6931
+ (184,3)       0.6931
+ (185,3)       0.6931
+ (186,3)       1.3863
+ (187,3)       0.6931
+ (188,3)       1.3863
+ (189,3)       0.6931
+ (190,3)       4.1589
+ (191,3)       0.6931
+ (192,3)       3.4657
+ (193,3)       2.0794
+ (194,3)       0.6931
+ (195,3)       0.6931
+ (196,3)       0.6931
+ (197,3)       0.6931
+ (198,3)       0.6931
+ (199,3)       0.6931
+ (200,3)       0.6931
+ (201,3)       0.6931
+ (202,3)       0.6931
+ (203,3)       0.6931
+ (204,3)       0.6931
+ (205,3)       0.6931
+ (206,3)       0.6931
+ (207,3)       0.6931
+ (208,3)       0.6931
+ (209,3)       0.6931
+ (210,3)       1.3863
+ (211,3)       0.6931
+ (212,3)       1.3863
+ (213,3)       1.3863
+ (214,3)       0.6931
+ (215,3)       0.6931
+ (216,3)       0.6931
+ (217,3)       0.6931
+ (218,3)       0.6931
+ (219,3)       0.6931
+ (220,3)       0.6931
+ (221,3)       2.0794
+ (222,3)       0.6931
+ (223,3)       0.6931
+ (224,3)       0.6931
+ (225,3)       1.3863
+ (226,3)       0.6931
+ (227,3)       0.6931
+ (228,3)       0.6931
+ (229,3)       0.6931
+ (230,3)       0.6931
+ (231,3)       0.6931
+ (232,3)       0.6931
+ (233,3)       0.6931
+ (234,3)       0.6931
+ (235,3)       0.6931
+ (236,3)       0.6931
+ (237,3)       0.6931
+ (238,3)       0.6931
+ (239,3)       0.6931
+ (240,3)       2.0794
+ (241,3)       0.6931
+ (242,3)       0.6931
+ (243,3)       0.6931
+ (244,3)       0.6931
+ (245,3)       0.6931
+ (246,3)       0.6931
+ (247,3)       0.6931
+ (248,3)       0.6931
+ (249,3)       0.6931
+ (250,3)       0.6931
+ (251,3)       0.6931
+ (252,3)       2.0794
+ (253,3)       1.3863
+ (254,3)       1.3863
+ (255,3)       0.6931
+ (256,3)       0.6931
+ (257,3)       0.6931
+ (258,3)       0.6931
+ (259,3)       0.6931
+ (260,3)       0.6931
+ (261,3)       0.6931
+ (262,3)       0.6931
+ (263,3)       0.6931
+ (264,3)       0.6931
+ (265,3)       0.6931
+ (266,3)       0.6931
+ (267,3)       0.6931
+ (268,3)       0.6931
+ (269,3)       0.6931
+ (270,3)       0.6931
+  (11,4)       0.6931
+  (13,4)       0.6931
+  (50,4)       0.6931
+ (141,4)       0.6931
+ (171,4)       3.4657
+ (178,4)       0.6931
+ (181,4)       0.6931
+ (182,4)       0.6931
+ (184,4)       0.6931
+ (185,4)       1.3863
+ (186,4)       0.6931
+ (188,4)       1.3863
+ (191,4)       0.6931
+ (197,4)       0.6931
+ (221,4)       1.3863
+ (225,4)       0.6931
+ (271,4)       0.6931
+ (272,4)       0.6931
+ (273,4)       0.6931
+ (274,4)       0.6931
+ (275,4)       0.6931
+ (276,4)       0.6931
+ (277,4)       0.6931
+ (278,4)       0.6931
+ (279,4)       0.6931
+ (280,4)       0.6931
+ (281,4)       0.6931
+ (282,4)       0.6931
+ (283,4)       0.6931
+ (284,4)       0.6931
+ (285,4)       0.6931
+ (286,4)       0.6931
+ (287,4)       0.6931
+ (288,4)       0.6931
+ (289,4)       0.6931
+ (290,4)       0.6931
+ (291,4)       0.6931
+ (292,4)       1.3863
+ (293,4)       0.6931
+ (294,4)       0.6931
+ (295,4)       0.6931
+ (296,4)       0.6931
+ (297,4)       0.6931
+ (298,4)       0.6931
+ (299,4)       0.6931
+ (300,4)       0.6931
+ (301,4)       0.6931
+ (302,4)       0.6931
+ (303,4)       2.0794
+ (304,4)       0.6931
+ (305,4)       0.6931
+ (306,4)       0.6931
+ (307,4)       0.6931
+ (308,4)       0.6931
+ (309,4)       0.6931
+ (310,4)       0.6931
+ (311,4)       0.6931
+ (312,4)       0.6931
+ (313,4)       0.6931
+ (314,4)       0.6931
+ (315,4)       0.6931
+ (316,4)       0.6931
+ (317,4)       0.6931
+ (318,4)       0.6931
+ (319,4)       1.3863
+ (320,4)       0.6931
+ (321,4)       0.6931
+ (322,4)       0.6931
+ (323,4)       0.6931
+ (324,4)       0.6931
+ (325,4)       1.3863
+ (326,4)       0.6931
+ (327,4)       0.6931
+ (328,4)       0.6931
+ (329,4)       0.6931
+ (330,4)       0.6931
+ (331,4)       1.3863
+ (332,4)       0.6931
+ (333,4)       0.6931
+ (334,4)       0.6931
+ (335,4)       0.6931
+ (336,4)       0.6931
+  (47,5)       0.6931
+  (58,5)       0.6931
+  (80,5)       0.6931
+ (245,5)       0.6931
+ (337,5)       2.7726
+ (338,5)       0.6931
+ (339,5)       0.6931
+ (340,5)       0.6931
+ (341,5)       1.3863
+ (342,5)       1.3863
+ (343,5)       0.6931
+ (344,5)       1.3863
+ (345,5)       0.6931
+ (346,5)       0.6931
+ (347,5)       0.6931
+ (348,5)       1.3863
+ (349,5)       1.3863
+ (350,5)       1.3863
+ (351,5)       0.6931
+ (352,5)       1.3863
+ (353,5)       0.6931
+ (354,5)       0.6931
+ (355,5)       0.6931
+ (356,5)       0.6931
+ (357,5)       0.6931
+ (358,5)       0.6931
+ (359,5)       0.6931
+ (360,5)       0.6931
+ (361,5)       0.6931
+ (362,5)       0.6931
+ (363,5)       0.6931
+ (364,5)       1.3863
+ (365,5)       3.4657
+ (366,5)       0.6931
+ (367,5)       0.6931
+ (368,5)       0.6931
+ (369,5)       0.6931
+ (370,5)       0.6931
+ (371,5)       0.6931
+ (372,5)       0.6931
+ (373,5)       0.6931
+ (374,5)       0.6931
+ (375,5)       0.6931
+ (376,5)       0.6931
+ (377,5)       0.6931
+ (378,5)       1.3863
+ (379,5)       0.6931
+ (380,5)       0.6931
+ (381,5)       0.6931
+ (382,5)       0.6931
+ (383,5)       0.6931
+ (384,5)       0.6931
+ (385,5)       0.6931
+ (386,5)       0.6931
+ (387,5)       0.6931
+ (388,5)       0.6931
+ (389,5)       0.6931
+ (390,5)       0.6931
+ (391,5)       0.6931
+ (392,5)       0.6931
+ (393,5)       0.6931
+ (394,5)       0.6931
+ (395,5)       0.6931
+ (396,5)       0.6931
+ (397,5)       0.6931
+ (398,5)       0.6931
+ (399,5)       0.6931
+ (400,5)       0.6931
+ (401,5)       0.6931
+ (402,5)       0.6931
+ (403,5)       0.6931
+ (404,5)       0.6931
+ (405,5)       0.6931
+ (406,5)       0.6931
+ (407,5)       0.6931
+ (408,5)       0.6931
+ (409,5)       0.6931
+  (13,6)       1.3863
+  (15,6)       0.6931
+  (25,6)       0.6931
+  (80,6)       1.3863
+ (128,6)       0.6931
+ (306,6)       0.6931
+ (320,6)       0.6931
+ (322,6)       0.6931
+ (326,6)       0.6931
+ (337,6)       4.1589
+ (338,6)       2.7726
+ (339,6)       2.7726
+ (344,6)       2.7726
+ (352,6)       0.6931
+ (370,6)       0.6931
+ (371,6)       1.3863
+ (382,6)       0.6931
+ (410,6)       0.6931
+ (411,6)       0.6931
+ (412,6)       0.6931
+ (413,6)       0.6931
+ (414,6)       0.6931
+ (415,6)       0.6931
+ (416,6)       0.6931
+ (417,6)       0.6931
+ (418,6)       0.6931
+ (419,6)       0.6931
+ (420,6)       1.3863
+ (421,6)       0.6931
+ (422,6)       0.6931
+ (423,6)       0.6931
+ (424,6)       0.6931
+ (425,6)       0.6931
+ (426,6)       0.6931
+ (427,6)       0.6931
+ (428,6)       1.3863
+ (429,6)       0.6931
+ (430,6)       0.6931
+ (431,6)       0.6931
+ (432,6)       0.6931
+ (433,6)       0.6931
+ (434,6)       0.6931
+ (435,6)       0.6931
+ (436,6)       0.6931
+ (437,6)       0.6931
+ (438,6)       0.6931
+ (439,6)       0.6931
+ (440,6)       0.6931
+ (441,6)       0.6931
+ (442,6)       0.6931
+ (443,6)       0.6931
+ (444,6)       0.6931
+ (445,6)       0.6931
+ (446,6)       2.0794
+ (447,6)       0.6931
+ (448,6)       1.3863
+ (449,6)       0.6931
+ (450,6)       0.6931
+ (451,6)       0.6931
+ (452,6)       0.6931
+ (453,6)       0.6931
+ (454,6)       0.6931
+ (455,6)       0.6931
+ (456,6)       0.6931
+ (457,6)       0.6931
+ (458,6)       0.6931
+ (459,6)       0.6931
+ (460,6)       0.6931
+ (461,6)       0.6931
+ (462,6)       1.3863
+ (463,6)       1.3863
+ (464,6)       0.6931
+ (465,6)       0.6931
+ (466,6)       0.6931
+ (467,6)       0.6931
+ (468,6)       0.6931
+ (469,6)       0.6931
+ (470,6)       0.6931
+ (471,6)       0.6931
+ (472,6)       1.3863
+ (473,6)       0.6931
+ (474,6)       0.6931
+ (475,6)       0.6931
+ (476,6)       0.6931
+ (477,6)       0.6931
+ (478,6)       0.6931
+ (479,6)       0.6931
+
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('conv2')" style="font-weight:bold">conv2</a>
+Sparse matrices are not supported.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('conv', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\datafun\conv.m', 41)" style="font-weight:bold">conv</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\datafun\conv.m',41,0)">line 41</a>)
+    c = conv2(a(:),b(:),shape);
+        ^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wconv1', 'C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wconv1.m', 21)" style="font-weight:bold">wconv1</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wconv1.m',21,0)">line 21</a>)
+y = conv(x,f,shape);
+    ^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('dwt', 'C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\dwt.m', 121)" style="font-weight:bold">dwt</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\dwt.m',121,0)">line 121</a>)
+z = wconv1(y,Lo_D,'valid');
+    ^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wavedec', 'C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wavedec.m', 83)" style="font-weight:bold">wavedec</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wavedec.m',83,0)">line 83</a>)
+    [x,d] = dwt(x,Lo_D,Hi_D,'mode',mode); % decomposition
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wavelet_columnas', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m', 37)" style="font-weight:bold">wavelet_columnas</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m',37,0)">line 37</a>)
+        [C, L] = wavedec(A_ajustada(:, j), log2(nueva_m), wavelet);
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('FuncCodDoc', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m', 4)" style="font-weight:bold">FuncCodDoc</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m',4,0)">line 4</a>)
+    Mwav=wavelet_columnas(Msig,decomposition,wavelet);
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>FDC_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 534)" style="font-weight:bold">TextClustersMaker>FDC_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',534,0)">line 534</a>)
+FDC=FuncCodDoc(M, dec_level, wav_trans)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''FDC_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('FDC_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('conv2')" style="font-weight:bold">conv2</a>
+Sparse matrices are not supported.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('conv', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\datafun\conv.m', 41)" style="font-weight:bold">conv</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\datafun\conv.m',41,0)">line 41</a>)
+    c = conv2(a(:),b(:),shape);
+        ^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wconv1', 'C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wconv1.m', 21)" style="font-weight:bold">wconv1</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wconv1.m',21,0)">line 21</a>)
+y = conv(x,f,shape);
+    ^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('dwt', 'C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\dwt.m', 121)" style="font-weight:bold">dwt</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\dwt.m',121,0)">line 121</a>)
+z = wconv1(y,Lo_D,'valid');
+    ^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wavedec', 'C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wavedec.m', 83)" style="font-weight:bold">wavedec</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\wavelet\core\wavelet\wavedec.m',83,0)">line 83</a>)
+    [x,d] = dwt(x,Lo_D,Hi_D,'mode',mode); % decomposition
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('wavelet_columnas', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m', 37)" style="font-weight:bold">wavelet_columnas</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\Auxiliares\wavelet_columnas.m',37,0)">line 37</a>)
+        [C, L] = wavedec(A_ajustada(:, j), log2(nueva_m), wavelet);
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('FuncCodDoc', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m', 4)" style="font-weight:bold">FuncCodDoc</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\1-DocCodFunction (!)\FuncCodDoc.m',4,0)">line 4</a>)
+    Mwav=wavelet_columnas(Msig,decomposition,wavelet);
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>FDC_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 534)" style="font-weight:bold">TextClustersMaker>FDC_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',534,0)">line 534</a>)
+FDC=FuncCodDoc(M, dec_level, wav_trans)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''FDC_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('FDC_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+matlab.lang.internal.introspective.errorDocCallback('conv2')
+Aplicando Descomposición Multiescala de la TFIDF
+
+{DescMultiesc is not found in the current folder or on the MATLAB path, but exists in:
+    C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\2-DescompMultiesc (!)
+
+<a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('cd ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\2-DescompMultiesc (!)''')">Change the MATLAB current folder</a> or <a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('addpath ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\2-DescompMultiesc (!)''')">add its folder to the MATLAB path</a>.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker>DM_Callback', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 672)" style="font-weight:bold">TextClustersMaker>DM_Callback</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',672,0)">line 672</a>)
+[Mreducida,terminos_eliminados]=DescMultiesc(M,dec_level,wav_trans,thresh_c,fq_thresh);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('gui_mainfcn', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m', 95)" style="font-weight:bold">gui_mainfcn</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\guide\gui_mainfcn.m',95,0)">line 95</a>)
+        feval(varargin{:});
+        ^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TextClustersMaker', 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m', 17)" style="font-weight:bold">TextClustersMaker</a> (<a href="matlab: opentoline('C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\TextClustersMaker.m',17,0)">line 17</a>)
+    gui_mainfcn(gui_State, varargin{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker(''DM_Callback'',hObject,eventdata,guidata(hObject))')" style="font-weight:bold">matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)TextClustersMaker('DM_Callback',hObject,eventdata,guidata(hObject))</a>
+} 
+Error while evaluating UIControl Callback.
+
+internal.matlab.desktop.commandwindow.executeCommandForUser('cd ''C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\2-DescompMultiesc (!)''')
+cd 'C:\Users\iosva\OneDrive\Documents\Estudiar\Maestría Edición XIV-Matemática Numérica\Tesis\Tesis\Programa\Master\II\3-WaveletMethods (!)\2-DescompMultiesc (!)'
